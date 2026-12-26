@@ -1,0 +1,12 @@
+# Dati letti dalla scheda e impostazioni locali
+backup/
+.claude/
+
+# File generati dalle prove
+test/fs/
+test/*.json
+test/*.log
+test/*.exe
+test/*.obj
+Custodia/verifica/
+build/
